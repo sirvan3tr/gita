@@ -1,0 +1,91 @@
+{
+  // ---------- Python editing ---------- //
+  "[python]": {
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll": "explicit",
+      "source.organizeImports": "explicit"
+    },
+    "editor.defaultFormatter": "charliermarsh.ruff"
+  },
+  // ---------- JavaScript/TypeScript editing ---------- //
+  "[javascript]": {
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll.eslint": "explicit",
+      "source.organizeImports": "explicit"
+    },
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll.eslint": "explicit",
+      "source.organizeImports": "explicit"
+    },
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascriptreact]": {
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll.eslint": "explicit",
+      "source.organizeImports": "explicit"
+    },
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll.eslint": "explicit",
+      "source.organizeImports": "explicit"
+    },
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  // ---------- Python language server (Ty) ---------- //
+  "python.languageServer": "None",
+  "ty.experimental.completions.enable": true,
+  "ty.importStrategy": "fromEnvironment",
+  "ty.path": ["/usr/local/bin/ty"],
+  "ty.interpreter": ["${workspaceFolder}/.venv/bin/python"],
+  "ty.logLevel": "error",
+  "ty.trace.server": "off",
+  // ---------- TypeScript language server ---------- //
+  "typescript.preferences.includePackageJsonAutoImports": "auto",
+  "typescript.suggest.autoImports": true,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "typescript.inlayHints.parameterNames.enabled": "literals",
+  "typescript.inlayHints.variableTypes.enabled": false,
+  "typescript.inlayHints.functionLikeReturnTypes.enabled": true,
+  // ---------- Ruff (Python) ---------- //
+  "ruff.nativeServer": "on",
+  // ---------- ESLint (JavaScript/TypeScript) ---------- //
+  "eslint.enable": true,
+  "eslint.run": "onSave",
+  "eslint.format.enable": true,
+  "eslint.codeActionsOnSave.mode": "problems",
+  // ---------- Prettier (JavaScript/TypeScript) ---------- //
+  "prettier.requireConfig": false,
+  "prettier.useEditorConfig": false,
+  // ---------- Editor hygiene ---------- //
+  "editor.rulers": [80],
+  // "editor.wordWrap": "wordWrapColumn",
+  "editor.wordWrapColumn": 80,
+  "files.trimTrailingWhitespace": true,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": true,
+  // ---------- File associations ---------- //
+  "files.associations": {
+    "*.mjs": "javascript",
+    "*.cjs": "javascript"
+  },
+  // ---------- Emmet ---------- //
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescript": "typescriptreact"
+  },
+  "kiroAgent.configureMCP": "Disabled"
+}
